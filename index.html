@@ -1,98 +1,65 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Centro de Transmisiones</title>
-
-<style>
-body{
-    background:#111;
-    color:white;
-    font-family:Arial,sans-serif;
-    margin:0;
-}
-
-header{
-    background:#1c1c1c;
-    text-align:center;
-    padding:15px;
-    font-size:30px;
-    font-weight:bold;
-}
-
-.menu{
-    text-align:center;
-    padding:20px;
-}
-
-button{
-    padding:12px 25px;
-    margin:5px;
-    font-size:18px;
-    cursor:pointer;
-    border:none;
-    border-radius:8px;
-}
-
-.player{
-    width:90%;
-    max-width:1200px;
-    height:675px;
-    margin:20px auto;
-}
-
-iframe{
-    width:100%;
-    height:100%;
-    border:none;
-    background:black;
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accesos rápidos</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      font-family: Arial, sans-serif;
+      background: #101827;
+      color: #f8fafc;
+    }
+    main {
+      width: min(100%, 520px);
+      padding: 28px;
+      border: 1px solid #334155;
+      border-radius: 18px;
+      background: #1e293b;
+      box-shadow: 0 16px 40px #0005;
+    }
+    h1 { margin: 0 0 8px; text-align: center; }
+    p { margin: 0 0 22px; text-align: center; color: #cbd5e1; }
+    .buttons { display: grid; gap: 12px; }
+    a {
+      display: block;
+      padding: 16px;
+      border-radius: 10px;
+      background: #2563eb;
+      color: white;
+      text-align: center;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background .15s, transform .15s;
+    }
+    a:hover { background: #1d4ed8; transform: translateY(-2px); }
+    .note { margin-top: 20px; font-size: 13px; color: #94a3b8; }
+  </style>
 </head>
-
 <body>
+  <main>
+    <h1>Mis accesos rápidos</h1>
+    <p>Elegí un botón para abrir tu sitio.</p>
 
-<header>
-📺 Centro de Transmisiones
-</header>
+    <div class="buttons">
+      <!-- Cambiá el texto y el enlace href de cada botón. -->
+      <a href="https://www.mediafire.com/file/cimojkt4bz6qeap/Cuphead+PS3+PORT+V1.0+OptiJuegos.pkg/file" target="_blank" rel="noopener noreferrer">Sitio 1</a>
+      <a href="https://example.com" target="_blank" rel="noopener noreferrer">Sitio 2</a>
+      <a href="https://example.com" target="_blank" rel="noopener noreferrer">Sitio 3</a>
+      <a href="https://example.com" target="_blank" rel="noopener noreferrer">Sitio 4</a>
+      <a href="https://example.com" target="_blank" rel="noopener noreferrer">Sitio 5</a>
+    </div>
 
-<div class="menu">
-    <button onclick="cargar(1)">Canal 1</button>
-    <button onclick="cargar(2)">Canal 2</button>
-    <button onclick="cargar(3)">Canal 3</button>
-</div>
-
-<div class="player">
-    <iframe
-    id="visor"
-    allowfullscreen
-    webkitallowfullscreen
-    mozallowfullscreen>
-</iframe>
-</div>
-
-<script>
-function cargar(canal){
-
-    if(canal==1){
-        document.getElementById("visor").src =
-        "https://streamtp-abc.net/global1.php?stream=tycsports";
-    }
-
-    if(canal==2){
-        document.getElementById("visor").src =
-        "https://streamtp-abc.net/global1.php?stream=espn";
-    }
-
-    if(canal==3){
-        document.getElementById("visor").src =
-        "nada";
-    }
-
-}
-</script>
- 
-
+    <div class="note">
+      Para personalizarlo: reemplazá cada <code>https://example.com</code> por tu URL
+      y cambiá “Sitio 1”, “Sitio 2”, etc. por los nombres que quieras.
+    </div>
+  </main>
 </body>
 </html>
